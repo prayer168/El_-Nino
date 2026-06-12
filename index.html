@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>聖嬰現象探險隊 🌊 國小互動教材</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ 導航列 ============ -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="nav-brand">🌊 聖嬰現象探險隊</div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-tab="goal"    onclick="go('goal')">📌 學習目標</button>
+      <button class="nav-tab" data-tab="story"   onclick="go('story')">🐟 認識聖嬰</button>
+      <button class="nav-tab" data-tab="lab"     onclick="go('lab')">🎚️ 海洋實驗室</button>
+      <button class="nav-tab" data-tab="compare" onclick="go('compare')">⚖️ 雙胞胎比一比</button>
+      <button class="nav-tab" data-tab="life"    onclick="go('life')">🌍 影響大搜查</button>
+      <button class="nav-tab" data-tab="quiz"    onclick="go('quiz')">🏆 闖關大挑戰</button>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+  <!-- ============ 1. 學習目標 ============ -->
+  <section class="panel active" id="tab-goal">
+    <span class="badge badge-cyan">單元一</span>
+    <h2 class="panel-title">📌 學習目標</h2>
+    <p class="panel-sub">今天我們要當「海洋氣候偵探」,調查一個讓全世界天氣大亂的神祕現象!</p>
+
+    <div class="grid-3">
+      <div class="goal-card">
+        <span class="goal-emoji">🔍</span>
+        <h3>觀察</h3>
+        <p>觀察太平洋的海水溫度和風,說出正常年和聖嬰年有什麼不一樣。</p>
+      </div>
+      <div class="goal-card">
+        <span class="goal-emoji">🎮</span>
+        <h3>操作</h3>
+        <p>動手調整「信風強度」滑桿,做出聖嬰現象和反聖嬰現象。</p>
+      </div>
+      <div class="goal-card">
+        <span class="goal-emoji">💡</span>
+        <h3>連結生活</h3>
+        <p>說出聖嬰現象對台灣和世界各地天氣的影響。</p>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <h3>🗺️ 探險路線圖</h3>
+      <div class="step-row">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h4>🐟 認識聖嬰</h4>
+          <p>從秘魯漁夫的故事開始,認識「聖嬰」這個名字的由來。</p>
+        </div>
+      </div>
+      <div class="step-row">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h4>🎚️ 海洋實驗室</h4>
+          <p>親手控制風的強度,看看海水、雲和魚會發生什麼變化。</p>
+        </div>
+      </div>
+      <div class="step-row">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h4>⚖️ 雙胞胎比一比</h4>
+          <p>比較「聖嬰」和「反聖嬰」這對性格相反的雙胞胎。</p>
+        </div>
+      </div>
+      <div class="step-row">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h4>🌍 影響大搜查 & 🏆 闖關挑戰</h4>
+          <p>調查世界各地受到的影響,最後通過測驗領取「海洋氣候偵探證書」!</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:18px;">
+        <button class="btn btn-primary" onclick="go('story')">開始探險 🚀</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. 認識聖嬰 ============ -->
+  <section class="panel" id="tab-story">
+    <span class="badge badge-orange">單元二</span>
+    <h2 class="panel-title">🐟 認識聖嬰現象</h2>
+    <p class="panel-sub">一切要從很久以前,南美洲秘魯的漁夫說起……</p>
+
+    <div class="glass-card">
+      <h3>🎣 漁夫的發現</h3>
+      <p>秘魯在南美洲,旁邊就是<span class="hl-cyan">東太平洋</span>。那裡的海水平常<span class="hl-cyan">又冷又營養</span>,海裡魚超級多,漁夫每天都能滿載而歸。</p>
+      <p>但漁夫們發現:每隔幾年,大約在<span class="hl-yellow">聖誕節前後</span>,海水會突然變得<span class="hl-red">溫暖</span>,魚也跟著變少了!</p>
+      <p>因為發生在聖誕節附近,漁夫就用西班牙文叫它 <span class="hl-orange">El Niño(聖嬰)</span>,意思是「小男孩」,也代表剛出生的耶穌。</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>💨 正常的太平洋長什麼樣子?</h3>
+      <p>太平洋上空有一種固定的風,叫做<span class="hl-cyan">信風</span>。它一年到頭都從<span class="hl-teal">東邊吹向西邊</span>,就像一台超大的吹風機。</p>
+      <div class="step-row">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h4>風把溫水推走</h4>
+          <p>信風把表面被太陽曬暖的海水,一路推向西邊(台灣、印尼那一帶)。</p>
+        </div>
+      </div>
+      <div class="step-row">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h4>西邊:溫水多 → 下雨多</h4>
+          <p>溫暖的海水讓空氣上升、形成很多雲,所以西太平洋常常下雨。</p>
+        </div>
+      </div>
+      <div class="step-row">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h4>東邊:冷水上來 → 魚很多</h4>
+          <p>東邊表面的溫水被推走後,海底的冷水會湧上來補位。冷水帶著滿滿的養分,小魚搶著來吃,秘魯漁夫就豐收啦!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <h3>😴 那聖嬰現象是怎麼發生的?</h3>
+      <p>有時候,信風這台吹風機會突然<span class="hl-red">變得有氣無力</span>。</p>
+      <p>風推不動海水,原本堆在西邊的溫暖海水就<span class="hl-orange">流回東邊</span>。於是──</p>
+      <p>🌊 東太平洋變暖 → 海底冷水上不來 → 養分變少 → <span class="hl-red">魚變少了</span><br>
+      ☁️ 雲和雨跟著溫水搬家 → 原本多雨的西邊<span class="hl-yellow">變乾旱</span>,原本乾燥的東邊<span class="hl-cyan">下大雨</span>!</p>
+      <p>這就是<span class="hl-orange">聖嬰現象</span>:風變弱,讓整個太平洋的海水和天氣都「大搬家」。它不是每年發生,大約 <span class="hl-cyan">2 到 7 年</span>來一次,一次可能持續好幾個月到一年多。</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>🧊 還有一個相反的兄弟:反聖嬰</h3>
+      <p>有時候信風不但沒變弱,反而<span class="hl-cyan">變得超級強</span>!溫水被推得更西邊、東邊冷水湧得更多,正常的情況變得更誇張。這叫做<span class="hl-cyan">反聖嬰現象(La Niña,小女孩)</span>。</p>
+      <p>想知道它們有什麼不同?先到實驗室親手做做看吧!</p>
+      <div style="text-align:center; margin-top:14px;">
+        <button class="btn btn-primary" onclick="go('lab')">進入海洋實驗室 🎚️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. 海洋實驗室 ============ -->
+  <section class="panel" id="tab-lab">
+    <span class="badge badge-teal">單元三</span>
+    <h2 class="panel-title">🎚️ 海洋實驗室</h2>
+    <p class="panel-sub">你現在是風的指揮官!左右拖動滑桿改變「信風強度」,觀察海水、雲雨和魚群的變化。</p>
+
+    <div class="lab-layout">
+      <div class="lab-main">
+        <canvas id="oceanCanvas" width="760" height="430"></canvas>
+        <div class="slider-block">
+          <div class="slider-label">
+            <span>💨 信風強度(東 → 西)</span>
+            <span class="val" id="windVal">50%</span>
+          </div>
+          <input type="range" id="windSlider" min="0" max="100" value="50" aria-label="信風強度">
+          <div class="slider-hints">
+            <span>← 風變弱(聖嬰)</span>
+            <span>正常</span>
+            <span>風變強(反聖嬰)→</span>
+          </div>
+        </div>
+        <div class="mode-btns">
+          <button class="btn small" id="btnElnino" onclick="setWind(10)">😴 聖嬰</button>
+          <button class="btn small" id="btnNormal" onclick="setWind(50)">🙂 正常年</button>
+          <button class="btn small" id="btnLanina" onclick="setWind(90)">💪 反聖嬰</button>
+          <button class="btn small" onclick="setWind(50)">🔄 重設</button>
+        </div>
+      </div>
+
+      <div class="lab-side">
+        <div class="sidebar-block">
+          <div id="modeName" class="mode-normal">🙂 正常年</div>
+          <p id="modeDesc">信風穩定地把溫水推向西邊,一切正常運作。</p>
+        </div>
+        <div class="sidebar-block">
+          <h4>📊 即時觀測數據</h4>
+          <div class="data-row"><span class="k">🌡️ 西太平洋海溫</span><span class="v" id="dWest">29°C</span></div>
+          <div class="data-row"><span class="k">🌡️ 東太平洋海溫</span><span class="v" id="dEast">22°C</span></div>
+          <div class="data-row"><span class="k">🌧️ 大雨下在哪</span><span class="v" id="dRain">西太平洋</span></div>
+          <div class="data-row"><span class="k">🐟 秘魯漁獲量</span><span class="v" id="dFish">豐收</span></div>
+        </div>
+        <div class="sidebar-block">
+          <h4>📝 觀察任務</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted);">
+            ① 把風調到最弱,溫暖海水(紅橘色)往哪邊移動?<br><br>
+            ② 雲和雨會跟著誰跑?<br><br>
+            ③ 什麼時候秘魯外海的魚最多?為什麼?
+          </p>
+        </div>
+        <div class="exp-box" id="labHint">💡 試試看:慢慢把滑桿往左拉,觀察溫水怎麼「流回」東邊。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. 雙胞胎比一比 ============ -->
+  <section class="panel" id="tab-compare">
+    <span class="badge badge-purple">單元四</span>
+    <h2 class="panel-title">⚖️ 聖嬰 vs 反聖嬰 比一比</h2>
+    <p class="panel-sub">這對「性格相反的雙胞胎」,把正常年夾在中間。比較看看他們有什麼不同!</p>
+
+    <div class="glass-card" style="overflow-x:auto;">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>😴 聖嬰年</th>
+            <th>🙂 正常年</th>
+            <th>💪 反聖嬰年</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>💨 信風</td>
+            <td class="col-nino">變弱</td>
+            <td class="col-norm">穩定</td>
+            <td class="col-nina">變強</td>
+          </tr>
+          <tr>
+            <td>🌊 溫暖海水位置</td>
+            <td class="col-nino">流回東太平洋</td>
+            <td class="col-norm">堆在西太平洋</td>
+            <td class="col-nina">更集中在西邊</td>
+          </tr>
+          <tr>
+            <td>🌡️ 東太平洋海溫</td>
+            <td class="col-nino">變暖</td>
+            <td class="col-norm">偏冷</td>
+            <td class="col-nina">更冷</td>
+          </tr>
+          <tr>
+            <td>🌧️ 大雨位置</td>
+            <td class="col-nino">移到中、東太平洋</td>
+            <td class="col-norm">西太平洋</td>
+            <td class="col-nina">更集中在西邊</td>
+          </tr>
+          <tr>
+            <td>🐟 秘魯漁獲</td>
+            <td class="col-nino">變少</td>
+            <td class="col-norm">豐收</td>
+            <td class="col-nina">更豐收</td>
+          </tr>
+          <tr>
+            <td>🇹🇼 台灣冬天</td>
+            <td class="col-nino">通常較暖</td>
+            <td class="col-norm">正常</td>
+            <td class="col-nina">通常較冷</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2">
+      <div class="glass-card">
+        <h3>😴 聖嬰小檔案</h3>
+        <p>西班牙文 <span class="hl-orange">El Niño</span>,意思是「小男孩、聖嬰」。</p>
+        <p>關鍵字:<span class="hl-red">風變弱、東邊變暖、天氣搬家</span>。</p>
+        <p>就像吹風機沒電了,熱水流回原本的冷水區。</p>
+      </div>
+      <div class="glass-card">
+        <h3>💪 反聖嬰小檔案</h3>
+        <p>西班牙文 <span class="hl-cyan">La Niña</span>,意思是「小女孩」。</p>
+        <p>關鍵字:<span class="hl-cyan">風變強、東邊更冷、正常情況加倍</span>。</p>
+        <p>就像吹風機開到最強,熱水被推得更遠。</p>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <h3>🧠 一句話記住它們</h3>
+      <p style="font-size:1.05rem; text-align:center;">
+        <span class="hl-orange">聖嬰=風弱,東邊暖</span> ・
+        <span class="hl-cyan">反聖嬰=風強,東邊更冷</span> ・
+        <span class="hl-teal">一切都是「信風」在指揮!</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 5. 影響大搜查 ============ -->
+  <section class="panel" id="tab-life">
+    <span class="badge badge-red">單元五</span>
+    <h2 class="panel-title">🌍 影響大搜查</h2>
+    <p class="panel-sub">聖嬰現象雖然發生在太平洋,影響卻會傳到全世界!點選左邊的地點調查看看。</p>
+
+    <div class="life-layout">
+      <div class="life-menu" id="lifeMenu"></div>
+      <div class="life-detail" id="lifeDetail"></div>
+    </div>
+  </section>
+
+  <!-- ============ 6. 闖關大挑戰 ============ -->
+  <section class="panel" id="tab-quiz">
+    <span class="badge badge-cyan">最終關卡</span>
+    <h2 class="panel-title">🏆 闖關大挑戰</h2>
+    <p class="panel-sub">海洋氣候偵探的最終考驗!答對越多,偵探等級越高。</p>
+
+    <div class="quiz-container">
+      <div class="quiz-progress"><div class="quiz-progress-bar" id="quizBar"></div></div>
+      <div class="glass-card" id="quizCard"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  🌊 聖嬰現象探險隊 — 國小自然科數位互動教材 | 適用中高年級 | 可投影、平板、手機使用
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
